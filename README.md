@@ -1,51 +1,153 @@
-<h2>Hey 👋, I'm <a href="https://stanleylim.me/">Stanley</a></h2>
-<p>I'm currently a software engineer at <strong><a href="https://www.snapchat.com/">Snapchat</a></strong> and formerly at <strong><a href="https://aws.amazon.com/">AWS</a></strong> based in 🌁 Seattle. I am working on some side projects, learning a couple new dishes, and trying to conquer the world as Tannu Tuva in HOI4.</p>
-<p><a href="https://stanleylim.me"><img src="https://img.shields.io/badge/-stanleylim.me-4E69C8?style=flat-square&amp;labelColor=4E69C8&amp;logo=Firefox&amp;link=https://stanleylim.me" alt="Website Badge"></a> <a href="https://medium.com/@serbis"><img src="https://img.shields.io/badge/-@serbis-14c767?style=flat-square&amp;labelColor=14c767&amp;logo=Medium&amp;link=https://medium.com/@serbis" alt="Medium Badge"></a> <a href="https://www.linkedin.com/in/serbis/"><img src="https://img.shields.io/badge/-@serbis-0077B5?style=flat-square&amp;labelColor=0077B5&amp;logo=LinkedIn&amp;link=https://www.linkedin.com/in/serbis/" alt="LinkedIn Badge"></a> <a href="https://dev.to/spiderpig86"><img src="https://img.shields.io/badge/-@spiderpig86-0A0A0A?style=flat-square&amp;labelColor=0A0A0A&amp;logo=dev.to&amp;link=https://dev.to/spiderpig86" alt="DevTo Badge"></a> <a href="https://open.spotify.com/user/1235099575"><img src="https://img.shields.io/badge/-@Stanley%20Lim-1ED760?style=flat-square&amp;labelColor=fff&amp;logo=Spotify&amp;link=https://open.spotify.com/user/1235099575" alt="Spotify Badge"></a></p>
-<p>🍌 Don't forget to get some Potassium 🍌</p>
-<img align="right" src="https://media1.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" />
-<h2>⚡️ A Few Quick Facts</h2>
-<ul>
-<li>🔭 I’m currently working on <a href="https://github.com/Spiderpig86/Cirrus">Cirrus</a>.</li>
-<li>🧐 Learning about <strong>serverless architectures</strong>, <strong>distributed systems</strong>, and a bit of <strong>ML</strong>.</li>
-<li>👨‍💻 Most of my projects are available on <a href="https://github.com/Spiderpig86">Github</a>.</li>
-<li>📝 I <del>regularly</del> write articles on <a href="https://blog.stanleylim.me">my blog</a>.</li>
-<li>💬 Ping me about <strong>react, koa, security, and cloud stuff</strong>.</li>
-<li>📙 Check out my <a href="https://www.stanleylim.me/resume/resume.pdf">resume</a>.</li>
-<li>🎉 Fun Fact: 我也会讲中文。</li>
-</ul>
-<h2>✒️ Recent Posts</h2>
-<details>
-    <summary>Explore</summary>
-    <li><a target="_blank" href="https://blog.stanleylim.me/maximizing-efficiency-and-impact---why-i-choose-mermaid-for-graph-creation">Maximizing Efficiency and Impact - Why I Choose Mermaid for Graph Creation — June 19, 2023</a></li><li><a target="_blank" href="https://blog.stanleylim.me/til-how-casing-can-break-netlify-functions">TIL How Casing Can Break Netlify Functions — February 27, 2023</a></li><li><a target="_blank" href="https://blog.stanleylim.me/godaddy-redirect-hack">GoDaddy Redirect Hack — December 20, 2022</a></li><li><a target="_blank" href="https://blog.stanleylim.me/airpods-not-charging-on-windows">Airpods Not Charging on Windows — August 19, 2022</a></li><li><a target="_blank" href="https://blog.stanleylim.me/the-fastest-way-to-develop-and-deploy-your-next-project">⚡ The Fastest Way to Develop and Deploy Your Next Project — June 09, 2022</a></li>
-</details>
-<p><a target="_blank" href="https://blog.stanleylim.me">Read More</a></p>
-<h2>🚀 Some Tools I Use</h2>
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="angular-js" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="vue" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="bootstrap" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gulp/gulp-plain.svg" alt="gulp" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original-wordmark.svg" alt="java" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" alt=".NET" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="mongodb" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="25" height="25" />
-<img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg" alt="python" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cucumber/cucumber-plain.svg" alt="cucumber" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/heroku/heroku-plain.svg" alt="heroku" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/travis/travis-plain.svg" alt="travis" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/aws/aws.png" alt="aws" width="25" height="25" />
-<img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="25" height="25" />
-<img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="25" height="25" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" alt="Go" width="25" height="25" />
+<h1 align="center">Hi, I'm Amr Elsaeed 👋</h1>
+<h3 align="center">Junior .NET Backend Developer | ASP.NET Core | REST APIs | System Design</h3>
+
+<p align="center">
+  I build backend systems focused on clean architecture, maintainability, security, and performance.
 </p>
-<img src="https://github-readme-stats.vercel.app/api?username=spiderpig86&show_icons=true&count_private=true" alt="spiderpig86" />
-<p><a href="http://hits.dwyl.com/spiderpig86/spiderpig86/spiderpig86.svg?style=flat-square"><img src="https://hits.dwyl.com/spiderpig86/spiderpig86/spiderpig86.svg?style=flat-square" alt="HitCount"></a></p>
+
+---
+
+## 🚀 About Me
+
+- Junior **.NET Backend Developer**
+- Focused on building **scalable web applications** using **ASP.NET Core**
+- Interested in **REST APIs**, **database design**, **clean architecture**, and **system design**
+- Currently improving my skills in:
+  - Advanced ASP.NET Core
+  - Performance optimization
+  - Authentication & authorization
+  - SQL Server query tuning
+  - Testing and backend best practices
+
+---
+
+## 🛠 Tech Stack
+
+### Languages
+- C#
+- Python
+- C++
+- JavaScript (Basic)
+
+### Backend
+- ASP.NET Core
+- ASP.NET MVC
+- REST APIs
+- SignalR
+
+### Data & Database
+- Entity Framework Core
+- ADO.NET
+- SQL Server
+- Stored Procedures
+- Database Design
+- Query Optimization
+
+### Architecture & Design
+- OOP
+- SOLID Principles
+- Clean Architecture
+- 3-Tier Architecture
+- Repository Pattern
+- Dependency Injection
+- UML
+- ERD Modeling
+
+### Security
+- HTTPS
+- CORS
+- ASP.NET Identity
+- JWT Authentication
+- Refresh Tokens
+- Role-Based Access Control
+- Policy-Based Authorization
+- Rate Limiting
+- Brute-Force Protection
+- Logging
+
+### Testing & Tools
+- NUnit
+- Git & GitHub
+- Postman
+- Visual Studio
+
+---
+
+## 📌 Featured Projects
+
+### 🛒 Mobify — Scalable E-Commerce Platform
+**Tech:** ASP.NET MVC, Entity Framework, SQL Server  
+- Built a full-stack e-commerce platform using a **3-tier architecture**
+- Applied **Repository Pattern** and **Dependency Injection**
+- Developed admin dashboard with full CRUD operations
+- Improved performance of database interactions
+- Added AJAX-based search and filtering
+
+🔗 Repo: [Mobify](https://github.com/amr-elsaed/Mobify)
+
+---
+
+### 🎟 Eventify — Event Ticketing & Venue Booking Platform
+**Tech:** ASP.NET MVC, Identity, EF, SQL Server  
+- Worked on event booking, venue renting, and ticket management
+- Implemented **role-based access** for Admin / Organizer / User
+- Contributed to database design and core modules
+- Collaborated in a team environment using Git/GitHub
+
+🔗 Repo: [Eventify](https://github.com/FaresEldagen/Eventify/tree/master)
+
+---
+
+### 🍽 Restaurant Management System
+**Tech:** ASP.NET MVC, Entity Framework, SQL Server  
+- Built a full CRUD restaurant management web application
+- Developed admin functionality for meals, categories, and images
+- Implemented ordering flow for users
+- Structured the project using clean MVC principles
+
+🔗 Repo: [Project Repository](https://github.com/amr-elsaed/Shoopify)
+
+---
+
+## 📚 What I Care About
+
+I like building backend systems that are:
+
+- Clean and maintainable
+- Secure by design
+- Easy to extend
+- Performance-aware
+- Based on solid engineering principles
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced backend architecture in .NET
+- Better API design for production systems
+- Performance optimization in C# and SQL Server
+- Writing cleaner and more testable code
+- System design fundamentals for real-world applications
+
+---
+
+## 🎯 2026 Goals
+
+- Land a **Junior .NET Backend Developer** role
+- Build stronger production-style backend projects
+- Improve testing, scalability, and performance skills
+- Create more polished open-source and portfolio repositories
+
+---
+
+## 📫 Connect With Me
+
+- **Email:** amr.elsaeed.dev@gmail.com
+- **LinkedIn:** [amr-elsaed](https://linkedin.com/in/amr-elsaed)
+- **GitHub:** [amr-elsaed](https://github.com/amr-elsaed)
+
+---
+
+<p align="center">
+  <i>“Building reliable backend systems with .NET, one project at a time.”</i>
+</p>
